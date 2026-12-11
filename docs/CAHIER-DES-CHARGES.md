@@ -28,3 +28,6 @@ Réseau social : fil, abonnements, messages, groupes, appels, publications vocal
 Charte Bogolan, web/mobile/admin, téléphone/tablette/ordinateur, mode simple, langues choisies et filtrage. Tests autonomes des parcours, preuves, journal de changements, validation humaine des actions physiques et sensibles. SIKIDA DEVELOPMENT.
 ## Décisions ouvertes
 Navigation 2D/3D/classique, recrutement des experts, modalités de traduction et marché du travail détaillé. Architecture technique, fournisseurs, barème de points et règles financières à valider. Aucun service financier ou média opérationnel à ce stade.
+
+## V1.03 — Visibilité du porteur (validée)
+Option C : choix entre identité publique, pseudonyme avec avatar et anonymat public. Identité réelle accessible aux seuls services habilités lorsque nécessaire; vérification et transparence obligatoires selon la nature de la campagne et les règles applicables. Consentement pour toute diffusion ou transformation de l'image et de la voix.
