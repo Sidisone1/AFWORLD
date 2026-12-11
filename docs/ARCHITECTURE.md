@@ -1,0 +1,2 @@
+# Architecture proposée (à valider)
+Applications web responsive/PWA, mobile et administration séparée. Modules journal, projets, identité/profils, agents IA, studio multimédia, modération, participations, portefeuille simulation, notifications, audit. API avec permissions granulaires, stockage privé des originaux, versions et consentements. Paiements réels désactivés par défaut. Tests unitaires, intégration, E2E, accessibilité, sécurité et terrain. Technologies et fournisseurs non arrêtés.
