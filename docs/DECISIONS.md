@@ -6,3 +6,5 @@
 - Les choix non explicitement validés restent ouverts. Voir cahier des charges.
 
 - V1.03 : C — libre choix de visibilité du porteur : identité publique, pseudonyme ou anonymat public sous réserve des obligations légales.
+
+- V1.05 : au moins un contenu valide parmi texte, vocal, vidéo et documents; validation IA puis humaine obligatoire avant publication.
